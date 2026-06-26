@@ -37,6 +37,6 @@ CodeAlpha_StockPortfolio/
 
 ## 👩‍💻 Author
 
-Lily
+JOTHI A
 
 CodeAlpha Python Programming Internship
