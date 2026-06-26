@@ -1,0 +1,5 @@
+STOCK PORTFOLIO
+----------------------------------------
+GOOGL | 3 shares | $140 | Value = $420
+----------------------------------------
+Total Investment Value = $420
