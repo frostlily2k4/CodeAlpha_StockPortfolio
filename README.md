@@ -2,8 +2,7 @@
 
 ## 📌 Project Description
 
-This is a Python-based Stock Portfolio Tracker developed as part of the CodeAlpha Python Programming Internship.
-
+This is a Python-based Stock Portfolio Tracker.
 The application allows users to enter stock symbols and quantities, calculates the total investment value, and saves the portfolio details to a text file.
 
 ## ✨ Features
@@ -38,5 +37,3 @@ CodeAlpha_StockPortfolio/
 ## 👩‍💻 Author
 
 JOTHI A
-
-CodeAlpha Python Programming Internship
